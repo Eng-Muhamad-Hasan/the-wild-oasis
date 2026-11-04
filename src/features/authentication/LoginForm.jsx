@@ -7,8 +7,8 @@ import SpinnerMini from "../../ui/SpinnerMini";
 import { useLogin } from "./useLogin";
 
 function LoginForm() {
-  const [email, setEmail] = useState("kefihi4184@fun4k.com");
-  const [password, setPassword] = useState("11111111");
+  const [email, setEmail] = useState("460995mhmdhsn@gmail.com");
+  const [password, setPassword] = useState("00000000");
   const { login, isPending } = useLogin();
   function handleSubmit(e) {
     e.preventDefault();
